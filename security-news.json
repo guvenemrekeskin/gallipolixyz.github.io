@@ -1,0 +1,463 @@
+{
+  "updatedAt": "2026-12-25T18:24:57.373215+00:00",
+  "articles": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "publishedAt": "2026-12-25T15:21:32+00:00"
+    },
+    {
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "publishedAt": "2026-12-25T07:32:57+00:00"
+    },
+    {
+      "title": "AirDrop Me If You Can",
+      "url": "https://calif.io/research/airdrop",
+      "publishedAt": "2026-12-24T22:22:00+00:00"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "publishedAt": "2026-12-24T20:35:45+00:00"
+    },
+    {
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "publishedAt": "2026-12-24T20:11:52+00:00"
+    },
+    {
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "publishedAt": "2026-12-24T08:18:22+00:00"
+    }
+  ],
+  "alert": {
+    "title": "Quantum CatDV · CVE-2026-156442",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+    "dateAdded": "2026-12-23"
+  },
+  "feeds": {
+    "lobsters": [
+      {
+        "title": "ZeroTier data security incident",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "publishedAt": "2026-12-25T07:32:57+00:00"
+      },
+      {
+        "title": "AirDrop Me If You Can",
+        "url": "https://calif.io/research/airdrop",
+        "publishedAt": "2026-12-24T22:22:00+00:00"
+      },
+      {
+        "title": "backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "publishedAt": "2026-12-24T20:11:52+00:00"
+      },
+      {
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "publishedAt": "2026-12-24T08:18:22+00:00"
+      },
+      {
+        "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+        "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+        "publishedAt": "2026-12-23T21:50:56+00:00"
+      },
+      {
+        "title": "Paged Out! Issue #10",
+        "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+        "publishedAt": "2026-12-23T19:59:45+00:00"
+      },
+      {
+        "title": "The Rising Cost of Securing hyper",
+        "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+        "publishedAt": "2026-12-22T18:05:54+00:00"
+      },
+      {
+        "title": "How to search documents we can’t read",
+        "url": "https://confer.to/blog/2026/08/private-ai-document-search/",
+        "publishedAt": "2026-12-22T06:41:05+00:00"
+      },
+      {
+        "title": "GitHub Apps now trust Actions workflows as credentials",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+        "publishedAt": "2026-12-21T12:23:37+00:00"
+      },
+      {
+        "title": "We're probably looking at the end of running \"stable versions\"",
+        "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+        "publishedAt": "2026-12-21T02:13:03+00:00"
+      },
+      {
+        "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "publishedAt": "2026-12-21T01:56:05+00:00"
+      },
+      {
+        "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+        "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+        "publishedAt": "2026-12-20T15:41:11+00:00"
+      },
+      {
+        "title": "Pwning the Wii: Contentbomb",
+        "url": "https://layle.me/posts/contentbomb/",
+        "publishedAt": "2026-12-20T08:49:29+00:00"
+      },
+      {
+        "title": "Nitrokey is now FIDO Level 2 certified",
+        "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "publishedAt": "2026-12-19T21:14:39+00:00"
+      },
+      {
+        "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+        "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+        "publishedAt": "2026-12-19T11:09:47+00:00"
+      },
+      {
+        "title": "XMPP Channel Binding",
+        "url": "https://blog.prosody.im/channel-binding/",
+        "publishedAt": "2026-12-19T10:50:04+00:00"
+      },
+      {
+        "title": "OpenWrt: Changes to the Security Support Policy",
+        "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+        "publishedAt": "2026-12-19T02:05:49+00:00"
+      },
+      {
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "url": "https://arxiv.org/abs/2612.26424",
+        "publishedAt": "2026-12-18T10:58:13+00:00"
+      },
+      {
+        "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+        "url": "https://gruss.cc/files/obfuscache.pdf",
+        "publishedAt": "2026-12-18T08:01:08+00:00"
+      },
+      {
+        "title": "macOS securityd hands the System keychain master key to any process",
+        "url": "https://seriot.ch/security/macos_securityd_system.html",
+        "publishedAt": "2026-12-17T22:02:08+00:00"
+      },
+      {
+        "title": "Engineering for Continuity in RPKI Certification",
+        "url": "https://labs.ripe.net/author/job/engineering-for-continuity-in-rpki-certification/",
+        "publishedAt": "2026-12-17T20:54:21+00:00"
+      },
+      {
+        "title": "Technical analysis of the November 2026 security incident",
+        "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+        "publishedAt": "2026-12-17T17:29:52+00:00"
+      },
+      {
+        "title": "Oracle24Shell",
+        "url": "https://oracle24shell.com/",
+        "publishedAt": "2026-12-17T10:21:53+00:00"
+      },
+      {
+        "title": "Upcoming Critical PHP Security Release",
+        "url": "https://www.php.net/archive/2026.php#2026-12-16-1",
+        "publishedAt": "2026-12-16T23:51:47+00:00"
+      }
+    ],
+    "bleepingcomputer": [
+      {
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "publishedAt": "2026-12-25T15:21:32+00:00"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "publishedAt": "2026-12-24T20:35:45+00:00"
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "publishedAt": "2026-12-24T14:00:43+00:00"
+      },
+      {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "publishedAt": "2026-12-24T13:02:50+00:00"
+      },
+      {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "publishedAt": "2026-12-24T10:50:25+00:00"
+      },
+      {
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "publishedAt": "2026-12-24T09:49:51+00:00"
+      },
+      {
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "publishedAt": "2026-12-23T20:56:29+00:00"
+      },
+      {
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "publishedAt": "2026-12-23T20:19:22+00:00"
+      },
+      {
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "publishedAt": "2026-12-23T18:33:14+00:00"
+      },
+      {
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "publishedAt": "2026-12-23T17:40:49+00:00"
+      },
+      {
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "publishedAt": "2026-12-23T15:00:10+00:00"
+      },
+      {
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "publishedAt": "2026-12-23T13:54:39+00:00"
+      },
+      {
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "publishedAt": "2026-12-23T10:40:05+00:00"
+      },
+      {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "publishedAt": "2026-12-23T09:34:17+00:00"
+      },
+      {
+        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+        "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "publishedAt": "2026-12-23T08:30:49+00:00"
+      }
+    ],
+    "trailofbits": [
+      {
+        "title": "Build a cryptographic inventory with Cryptogrep",
+        "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+        "publishedAt": "2026-12-23T12:00:00+00:00"
+      },
+      {
+        "title": "Escaping the Lean web editor's sandbox",
+        "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+        "publishedAt": "2026-12-22T12:00:00+00:00"
+      },
+      {
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+        "publishedAt": "2026-12-10T12:00:00+00:00"
+      },
+      {
+        "title": "A patching playbook built from 500+ merged fixes",
+        "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+        "publishedAt": "2026-12-08T12:00:00+00:00"
+      },
+      {
+        "title": "Answering your questions about Anthropic's lattice cryptography results",
+        "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+        "publishedAt": "2026-12-01T18:30:00+00:00"
+      },
+      {
+        "title": "After Binance, check what your signing systems can approve",
+        "url": "https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/",
+        "publishedAt": "2026-11-06T12:00:00+00:00"
+      },
+      {
+        "title": "The cryptography behind electronic voting (and why paper ballots are still essential)",
+        "url": "https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/",
+        "publishedAt": "2026-11-03T12:00:00+00:00"
+      },
+      {
+        "title": "Backporting security fixes at scale with Codex",
+        "url": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
+        "publishedAt": "2026-11-02T12:00:00+00:00"
+      },
+      {
+        "title": "Your AI agent fixed the bug, but what else did it change?",
+        "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
+        "publishedAt": "2026-10-21T15:00:00+00:00"
+      },
+      {
+        "title": "Package managers have an integrity problem",
+        "url": "https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/",
+        "publishedAt": "2026-10-14T11:00:00+00:00"
+      },
+      {
+        "title": "SequenceHash: multihashing for the rest of us",
+        "url": "https://blog.trailofbits.com/2026/10/02/sequencehash-multihashing-for-the-rest-of-us/",
+        "publishedAt": "2026-10-02T11:00:00+00:00"
+      },
+      {
+        "title": "Don't let TEEs break your MPC",
+        "url": "https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/",
+        "publishedAt": "2026-09-25T11:00:00+00:00"
+      },
+      {
+        "title": "SAML: A fractal of bad design",
+        "url": "https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/",
+        "publishedAt": "2026-09-21T11:00:00+00:00"
+      },
+      {
+        "title": "Auditing in the age of (good enough) AI",
+        "url": "https://blog.trailofbits.com/2026/09/18/auditing-in-the-age-of-good-enough-ai/",
+        "publishedAt": "2026-09-18T11:00:00+00:00"
+      },
+      {
+        "title": "1Password's AI patching benchmark is misleading",
+        "url": "https://blog.trailofbits.com/2026/09/15/1passwords-ai-patching-benchmark-is-misleading/",
+        "publishedAt": "2026-09-15T11:00:00+00:00"
+      },
+      {
+        "title": "A “proof” of Fermat’s Last Theorem that fits the margin",
+        "url": "https://blog.trailofbits.com/2026/09/09/a-proof-of-fermats-last-theorem-that-fits-the-margin/",
+        "publishedAt": "2026-09-09T11:00:00+00:00"
+      },
+      {
+        "title": "VMs won't contain cyber-capable agents",
+        "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/",
+        "publishedAt": "2026-08-26T11:00:00+00:00"
+      },
+      {
+        "title": "State divergence enables unauthorized access",
+        "url": "https://blog.trailofbits.com/2026/08/25/state-divergence-enables-unauthorized-access/",
+        "publishedAt": "2026-08-25T11:00:00+00:00"
+      },
+      {
+        "title": "How Trail of Bits helps verify the integrity of your Signal chats",
+        "url": "https://blog.trailofbits.com/2026/08/11/how-trail-of-bits-helps-verify-the-integrity-of-your-signal-chats/",
+        "publishedAt": "2026-08-11T17:30:00+00:00"
+      },
+      {
+        "title": "A few notes on AWS Nitro Enclaves: KMS integration",
+        "url": "https://blog.trailofbits.com/2026/08/05/a-few-notes-on-aws-nitro-enclaves-kms-integration/",
+        "publishedAt": "2026-08-05T11:00:00+00:00"
+      }
+    ],
+    "ncsc": [
+      {
+        "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+        "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "publishedAt": "2026-12-09T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+        "publishedAt": "2026-12-02T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC statement on recent post-quantum cryptography research",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+        "publishedAt": "2026-12-01T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC scheme will help critical organisations test their cyber defences",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+        "publishedAt": "2026-11-11T12:00:00+00:00"
+      },
+      {
+        "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+        "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+        "publishedAt": "2026-11-03T12:00:00+00:00"
+      },
+      {
+        "title": "Critical security issue affecting PHP",
+        "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+        "publishedAt": "2026-10-21T12:00:00+00:00"
+      },
+      {
+        "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
+        "url": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
+        "publishedAt": "2026-10-08T12:00:00+00:00"
+      },
+      {
+        "title": "Incident affecting ASOS customers",
+        "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
+        "publishedAt": "2026-10-06T12:00:00+00:00"
+      },
+      {
+        "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
+        "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
+        "publishedAt": "2026-09-28T12:00:00+00:00"
+      },
+      {
+        "title": "UK and allies expose spyware used by Iranian state actors to target dissidents, activists and journalists",
+        "url": "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
+        "publishedAt": "2026-09-15T12:00:00+00:00"
+      },
+      {
+        "title": "Iranian cyber targeting of dissidents, activists and journalists",
+        "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
+        "publishedAt": "2026-09-15T12:00:00+00:00"
+      },
+      {
+        "title": "Disruptive cyber activity highlights risk from internet-exposed systems and edge devices",
+        "url": "https://www.ncsc.gov.uk/news/disruptive-cyber-activity-highlights-risk-from-internet-exposed-systems-and-edge-devices",
+        "publishedAt": "2026-08-27T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC statement in response to recent incidents resulting from frontier AI evaluations",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations",
+        "publishedAt": "2026-08-04T12:00:00+00:00"
+      },
+      {
+        "title": "UK and partners expose Russian state-supported actors for new ‘zero-click’ phishing campaign targeting Western organisations",
+        "url": "https://www.ncsc.gov.uk/news/uk-and-partners-expose-russian-state-supported-actors-for-new-zero-click-phishing-campaign",
+        "publishedAt": "2026-07-23T12:00:00+00:00"
+      },
+      {
+        "title": "UK and Allies urge critical sectors to improve defences against Russian intelligence targeting",
+        "url": "https://www.ncsc.gov.uk/news/uk-and-allies-urge-critical-sectors-to-improve-defences-against-russian-intelligence-targeting",
+        "publishedAt": "2026-07-13T12:00:00+00:00"
+      },
+      {
+        "title": "The AI shift in cyber risk: why leaders must act now",
+        "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
+        "publishedAt": "2026-06-22T12:00:00+00:00"
+      },
+      {
+        "title": "Alert: NCSC issues advice following global targeting of Fortinet firewalls and VPN gateways",
+        "url": "https://www.ncsc.gov.uk/news/advice-following-global-targeting-of-fortinet-firewalls-and-vpn-gateways",
+        "publishedAt": "2026-06-18T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC CEO: Hostile states linked to three-quarters of cyber attacks affecting UK's critical systems",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-ceo-hostile-states-linked-to-three-quarters-of-cyber-attacks",
+        "publishedAt": "2026-06-17T12:00:00+00:00"
+      },
+      {
+        "title": "NCSC: Leave passwords in the past - passkeys are the future",
+        "url": "https://www.ncsc.gov.uk/news/ncsc-leave-passwords-in-the-past-passkeys-are-the-future",
+        "publishedAt": "2026-04-23T12:00:00+00:00"
+      },
+      {
+        "title": "International cyber agencies share fresh advice to defend against China-linked covert networks",
+        "url": "https://www.ncsc.gov.uk/news/international-cyber-agencies-fresh-advice-defend-against-china-linked-covert-networks",
+        "publishedAt": "2026-04-23T12:00:00+00:00"
+      }
+    ]
+  },
+  "sourceStatus": {
+    "bleepingcomputer": {
+      "lastSuccessAt": "2026-12-25T18:24:57.373215+00:00",
+      "ok": true
+    },
+    "trailofbits": {
+      "lastSuccessAt": "2026-12-25T18:24:57.373215+00:00",
+      "ok": true
+    },
+    "ncsc": {
+      "lastSuccessAt": "2026-12-25T18:24:57.373215+00:00",
+      "ok": true
+    },
+    "lobsters": {
+      "lastSuccessAt": "2026-12-25T18:24:57.373215+00:00",
+      "ok": true
+    }
+  }
+}
