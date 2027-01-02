@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2027-01-02T06:52:30.573082+00:00",
+  "updatedAt": "2027-01-02T15:36:04.895275+00:00",
   "articles": [
+    {
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "publishedAt": "2027-01-02T15:11:21+00:00"
+    },
+    {
+      "title": "Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/31/4",
+      "publishedAt": "2027-01-02T14:21:12+00:00"
+    },
+    {
+      "title": "oss-security - Secureboot bypass using shim >=15.7",
+      "url": "https://www.openwall.com/lists/oss-security/2027/01/02/2",
+      "publishedAt": "2027-01-02T13:19:06+00:00"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+      "publishedAt": "2027-01-02T10:52:17+00:00"
+    },
+    {
+      "title": "credcheck v6.1 has been released",
+      "url": "https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
+      "publishedAt": "2027-01-02T10:41:18+00:00"
+    },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
       "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "publishedAt": "2027-01-01T13:31:39+00:00"
-    },
-    {
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "publishedAt": "2026-12-31T20:56:54+00:00"
-    },
-    {
-      "title": "What the new US guidance on cryptography means for your SSH Keys ·",
-      "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
-      "publishedAt": "2026-12-31T17:05:44+00:00"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "publishedAt": "2026-12-31T16:52:31+00:00"
-    },
-    {
-      "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
-      "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
-      "publishedAt": "2026-12-31T16:50:12+00:00"
-    },
-    {
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
-      "publishedAt": "2026-12-31T16:04:45+00:00"
     }
   ],
   "alert": {
@@ -39,6 +39,26 @@
   },
   "feeds": {
     "lobsters": [
+      {
+        "title": "Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/31/4",
+        "publishedAt": "2027-01-02T14:21:12+00:00"
+      },
+      {
+        "title": "oss-security - Secureboot bypass using shim >=15.7",
+        "url": "https://www.openwall.com/lists/oss-security/2027/01/02/2",
+        "publishedAt": "2027-01-02T13:19:06+00:00"
+      },
+      {
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+        "publishedAt": "2027-01-02T10:52:17+00:00"
+      },
+      {
+        "title": "credcheck v6.1 has been released",
+        "url": "https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
+        "publishedAt": "2027-01-02T10:41:18+00:00"
+      },
       {
         "title": "What the new US guidance on cryptography means for your SSH Keys ·",
         "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
@@ -143,29 +163,14 @@
         "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
         "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
         "publishedAt": "2026-12-28T15:29:19+00:00"
-      },
-      {
-        "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-        "publishedAt": "2026-12-28T11:08:43+00:00"
-      },
-      {
-        "title": "ZeroTier data security incident",
-        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "publishedAt": "2026-12-25T07:32:57+00:00"
-      },
-      {
-        "title": "AirDrop Me If You Can",
-        "url": "https://calif.io/research/airdrop",
-        "publishedAt": "2026-12-24T22:22:00+00:00"
-      },
-      {
-        "title": "backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "publishedAt": "2026-12-24T20:11:52+00:00"
       }
     ],
     "bleepingcomputer": [
+      {
+        "title": "The biggest cybersecurity and cyberattack stories of 2026",
+        "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+        "publishedAt": "2027-01-02T15:11:21+00:00"
+      },
       {
         "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
         "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
@@ -235,11 +240,6 @@
         "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
         "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
         "publishedAt": "2026-12-30T08:14:11+00:00"
-      },
-      {
-        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-        "publishedAt": "2026-12-29T20:36:45+00:00"
       }
     ],
     "trailofbits": [
@@ -449,19 +449,19 @@
   },
   "sourceStatus": {
     "bleepingcomputer": {
-      "lastSuccessAt": "2027-01-02T06:52:30.573082+00:00",
+      "lastSuccessAt": "2027-01-02T15:36:04.895275+00:00",
       "ok": true
     },
     "trailofbits": {
-      "lastSuccessAt": "2027-01-02T06:52:30.573082+00:00",
+      "lastSuccessAt": "2027-01-02T15:36:04.895275+00:00",
       "ok": true
     },
     "ncsc": {
-      "lastSuccessAt": "2027-01-02T06:52:30.573082+00:00",
+      "lastSuccessAt": "2027-01-02T15:36:04.895275+00:00",
       "ok": true
     },
     "lobsters": {
-      "lastSuccessAt": "2027-01-02T06:52:30.573082+00:00",
+      "lastSuccessAt": "2027-01-02T15:36:04.895275+00:00",
       "ok": true
     }
   }
